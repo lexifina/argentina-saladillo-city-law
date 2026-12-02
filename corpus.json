@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/saladillo/acts",
+ "path": "argentina/buenos-aires/saladillo/acts",
+ "acts": 211,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Saladillo (SIBOM)",
+ "name": "Saladillo",
+ "code": "AR-B-SALADILLO",
+ "language": "es",
+ "coverage": "211 acts, 211 dated versions from 2018-01-17 to 2026-07-23; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2018-01-17",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Saladillo (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
